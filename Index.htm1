@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>My Life Goal App</title>
+    <style>
+        body {
+            font-family: Arial;
+            background: #f4f6f8;
+            text-align: center;
+            padding: 20px;
+        }
+        .box {
+            background: white;
+            padding: 20px;
+            margin: 20px auto;
+            max-width: 400px;
+            border-radius: 10px;
+            box-shadow: 0 0 10px rgba(0,0,0,0.1);
+        }
+        input, button {
+            padding: 10px;
+            margin: 5px;
+            width: 90%;
+        }
+        button {
+            background: #4CAF50;
+            color: white;
+            border: none;
+            border-radius: 5px;
+        }
+        h1 {
+            color: #333;
+        }
+    </style>
+</head>
+<body>
+
+<h1>My Life Goal App</h1>
+
+<div class="box">
+    <h3>Set Language Goal</h3>
+    <input type="text" id="language" placeholder="Enter Language (e.g. Chinese)">
+    <input type="number" id="months" placeholder="Months to Complete">
+    <button onclick="saveGoal()">Save Goal</button>
+    <p id="result"></p>
+</div>
+
+<script>
+function saveGoal() {
+    var language = document.getElementById("language").value;
+    var months = document.getElementById("months").value;
+    if(language && months) {
+        document.getElementById("result").innerHTML =
+        "You will master " + language + " in " + months + " months! 🚀";
+    } else {
+        document.getElementById("result").innerHTML =
+        "Please enter both fields.";
+    }
+}
+</script>
+
+</body>
+</html>
